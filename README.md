@@ -11,7 +11,7 @@ A disciplined research program exploring under-investigated problems in mathemat
 - **Log every run**, including days with no breakthrough.
 - **Publish solutions only after rigorous checking and documented prior-art investigation.
 
-The schedule is maintained in [docs/SCHEDULE.md](docs/SCHEDULE.md). Every execution must append an entry to [research-log/](research-log/), using [templates/DAILY-LOG.md](templates/DAILY-LOG.md).
+The long-term direction is the **Unified Discovery Engine**. Its reference architecture is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), the staged strategy is in [docs/ROADMAP.md](docs/ROADMAP.md), and the canonical research data contract is in [docs/RESEARCH-DATA-MODEL.md](docs/RESEARCH-DATA-MODEL.md). The schedule is maintained in [docs/SCHEDULE.md](docs/SCHEDULE.md). Every daily execution must append an entry to [research-log/](research-log/), using [templates/DAILY-LOG.md](templates/DAILY-LOG.md).
 
 ## Research domains
 
