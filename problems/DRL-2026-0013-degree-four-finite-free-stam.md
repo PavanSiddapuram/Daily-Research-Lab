@@ -1,0 +1,73 @@
+# DRL-2026-0013 — Degree-four finite-free l^p Stam inequality
+
+- **Created:** 2026-12-26 (Asia/Kolkata)
+- **Domain:** Classical analysis, finite free probability, information inequalities
+- **Status:** likely-open-provisional; novelty-unresolved
+- **Stable question ID:** DRL-2026-0013
+
+## Precise research question
+
+For a monic real-rooted polynomial f of degree n with simple roots a_1,...,a_n, define score coordinates
+
+s_i(f) = sum_{j != i} 1/(a_i-a_j)
+
+and finite-free l^p Fisher information
+
+Phi_{n,p}(f) = sum_i |s_i(f)|^p.
+
+Let boxplus_n be the finite free additive convolution of Marcus, Spielman and Srivastava. The Hashemi conjecture, as quoted in the sources below, asks for superadditivity of
+
+Phi_{n,p}(f boxplus_n g)^(-1/(p-1))
+
+relative to Phi_{n,p}(f)^(-1/(p-1)) + Phi_{n,p}(g)^(-1/(p-1)), for n >= 3 and 1 < p <= 2, under the source paper's admissibility and normalization conventions.
+
+The immediate next case is n=4: establish or refute the inequality for all admissible pairs f,g and all 1 < p <= 2, or establish a rigorously justified subrange/structural class.
+
+## Motivation
+
+A paper submitted 2026-12-25 proves the conjecture for degree three in a stronger stated form and proves the degree-two inequality with a sharp p-range. Its research-details page explicitly says degrees four and higher remain open in that paper's scope. It reports high-precision counterexample searches at degrees 3, 4, 5, 6 and 8 without finding a counterexample. Degree four is the smallest unresolved dimension after the new degree-three result.
+
+## Prior-art investigation
+
+**Date searched:** 2026-12-26 (Asia/Kolkata)
+
+**Exact queries:**
+- "The finite free l^p Stam inequality in degree three" Scott Schubr
+- "Hashemi" "finite free" "Fisher information" conjecture 5.2
+- "finite free Stam inequality" degree four counterexample
+- "finite free additive convolution" l^p Fisher information n=4
+
+**Sources consulted:**
+1. Scott Schubr, *The finite free l^p Stam inequality in degree three*, public edition submitted 2026-12-25, DOI 10.5281/zenodo.25627295. https://research.luminaryoddities.org/LO-2026-0754/v/1 — abstract states degree-three result, degree-two result, interval-arithmetic certification, and high-precision searches at selected degrees. Accessed 2026-12-26.
+2. Schubr, research-details and reproduction record. https://research.luminaryoddities.org/LO-2026-0754 — states scope: Conjecture 5.2 of Hashemi proved in degree three for all p in (1,2], degree-two inequality, degrees four and higher remain open; includes package/PDF hashes. Accessed 2026-12-26.
+3. Baran Hashemi, *FlowBoost Reveals Phase Transitions and Spectral Structure in Finite Free Information Inequalities*, arXiv:2604.11922, 2026-04-13. https://arxiv.org/abs/2604.11922 — original generalized inequality and conjectural framework. Accessed 2026-12-26.
+
+**Coverage limitations:** Targeted search, not an exhaustive review of finite free probability, all references, later versions or independent work. The new paper is a public preprint/archive edition, not peer-reviewed evidence in this run. Its numerical search was not reproduced by this laboratory.
+
+## Attempts
+
+- Isolated n=4 as the smallest next case not covered by the new degree-three result.
+- Treated the reported n=4 numerical search as evidence against easy counterexamples, not proof.
+- No parameter reduction, symbolic calculation, interval arithmetic, numerical optimization, counterexample search or code execution was performed.
+- No Lean formalization was attempted.
+
+## Verification
+
+- Small-case checks: not run.
+- Counterexample search: not run by this laboratory.
+- Independent reviewer: not performed.
+- Lean / Mathlib: not run.
+- Compilation: not run.
+- Mathematical proof: none.
+
+## Outcome
+
+**likely-open-provisional; novelty-unresolved.** The source explicitly reports degrees four and higher as remaining open in its scope, but this laboratory has not independently established open status. No theorem, counterexample or new bound is claimed.
+
+## Next steps
+
+1. Retrieve and inspect the complete Hashemi and Schubr source packages; verify exact hypotheses and normalizations.
+2. Derive a degree-four parameterization modulo translation and scaling only if justified.
+3. Reproduce the reported degree-four numerical search with documented precision, parameterization and independent code.
+4. Consider interval arithmetic only after a compact domain and rigorous error bounds are established.
+5. Search subsequent literature and equivalent formulations before any novelty claim.
