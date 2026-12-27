@@ -71,3 +71,17 @@ A paper submitted 2026-12-25 proves the conjecture for degree three in a stronge
 3. Reproduce the reported degree-four numerical search with documented precision, parameterization and independent code.
 4. Consider interval arithmetic only after a compact domain and rigorous error bounds are established.
 5. Search subsequent literature and equivalent formulations before any novelty claim.
+
+
+## Timestamped addendum — 2026-12-27 08:04 IST
+
+A fresh public-web search was performed on 2026-12-27 for:
+- "finite free l^p Stam inequality" degree 4 after December 25 2026
+- "finite free Stam inequality" degree four counterexample
+- "finite free additive convolution" l^p Fisher information n=4
+
+The search surfaced the same Schubr public edition (submitted 2026-12-25; DOI 10.5281/zenodo.25627295), whose scope statement says degrees four and higher remain open. No newer degree-four result was found in this targeted search. This is not an exhaustive literature review and does not independently establish open status. The reported numerical search at n=4 remains the paper author's result; this laboratory did not reproduce it.
+
+No new proof, counterexample, numerical computation, interval certificate, or Lean build was produced. Status remains `likely-open-provisional; novelty-unresolved`. Next action remains exact source-package inspection followed by a reproducible degree-four search only after parameterization and assumptions are verified.
+
+Source rechecked: https://research.luminaryoddities.org/LO-2026-0754 (accessed 2026-12-27).
