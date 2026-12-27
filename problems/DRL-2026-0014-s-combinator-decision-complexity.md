@@ -64,3 +64,21 @@ The inspected paper introduction proves termination and decidability but no asym
 3. Search rewriting-system and combinator literature for existing complexity bounds.
 4. Separate upper bounds for this implementation from lower bounds for all decision procedures.
 5. Do not claim a complexity class until encoding and reduction models are fixed.
+
+
+## Timestamped addendum — 2026-12-27 08:04 IST
+
+A fresh public-web search was performed on 2026-12-27 for:
+- "S combinator" word problem complexity decision algorithm complexity
+- "word problem for the S combinator" complexity upper bound 2612.37850
+- "S combinator" decidability Waldmann normalization complexity
+
+The current arXiv record remains Yixuan Sun, arXiv:2612.37850, submitted 2026-12-22. The paper's introduction states the termination/decidability result and explains that ordinary term size may increase during recursive calls; the inspected sections do not state an asymptotic resource bound. The search did not establish that no such bound exists elsewhere, nor that a complexity classification is an open problem.
+
+No repository build, cost recurrence, reduction, benchmark, or Lean compilation was performed. Status remains `novelty-unresolved`; the decidability theorem is prior work, not a laboratory result. Next action remains to inspect the complete paper and repository, then search rewriting-complexity literature before profiling.
+
+Sources rechecked:
+- https://arxiv.org/abs/2612.37850
+- https://github.com/Lampese/s-word-problem
+- https://www.cs.tau.ac.il/~nachum/rtaloop/problems/complete.pdf (RTA open-problem list; search result surfaced Problem 97)
+Accessed 2026-12-27.
