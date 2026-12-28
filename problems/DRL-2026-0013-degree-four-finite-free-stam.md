@@ -85,3 +85,28 @@ The search surfaced the same Schubr public edition (submitted 2026-12-25; DOI 10
 No new proof, counterexample, numerical computation, interval certificate, or Lean build was produced. Status remains `likely-open-provisional; novelty-unresolved`. Next action remains exact source-package inspection followed by a reproducible degree-four search only after parameterization and assumptions are verified.
 
 Source rechecked: https://research.luminaryoddities.org/LO-2026-0754 (accessed 2026-12-27).
+
+
+## Corrective addendum — 2026-12-28 08:04 IST
+
+A targeted literature recheck found an important distinction that the original dossier and 2026-12-26/27 summaries did not state clearly enough. The ordinary finite-free Stam inequality is the p=2 case and is already proved for every degree n in prior 2026 work. The February 2026 Yale/Cowles First Proof solutions document also states the all-degree theorem. Thus it would be incorrect to describe the ordinary p=2 finite-free Stam inequality at degree four as open.
+
+The December 25, 2026 Schubr preprint concerns a broader ell^p score/Fisher-information inequality. It explicitly identifies p=2 with the already-known classical Stam inequality, proves the conjectured range 1<p<=2 for n=3 (and a degree-two case), and says degrees four and higher remain open in the scope of that preprint. Its stronger degree-three statement is superadditivity of Psi_p(f)=||s(f)||_p^{-2}; equivalently, since Phi_{n,p}=||s||_p^p, Psi_p=Phi_{n,p}^{-2/p}. The general conjectured power is Phi_{n,p}^{-1/(p-1)}. These exponents coincide at p=2 but not generally for p<2.
+
+**Corrected precise target:** For n=4 and 1<p<2, establish or refute the Schubr/Hashemi generalized inequality under the exact admissibility and normalization conventions in Hashemi Conjecture 5.2 and Schubr LO-2026-0754/v1. Do not include p=2 as an open case.
+
+**Exact queries searched 2026-12-28:**
+- "The finite free l^p Stam inequality in degree three" Schubr p 1 2 degree four
+- "Hashemi" "Conjecture 5.2" finite free l^p Stam inequality
+- "Proof of the Finite Free Stam Inequality" Wolz Althofer theorem all degrees 2026
+- finite free Stam inequality generalized p Fisher information polynomial score conjecture
+
+**Sources consulted:**
+1. Scott Schubr, The finite free l^p Stam inequality in degree three, public edition v1, submitted 2026-12-25, DOI 10.5281/zenodo.25627295. https://research.luminaryoddities.org/LO-2026-0754 and https://research.luminaryoddities.org/LO-2026-0754/v/1/read. Accessed 2026-12-28.
+2. Jorge Garza-Vargas, Nikhil Srivastava, Zachary Stier, Finite Free Information Inequalities, arXiv:2602.15822, submitted 2026-02-17. https://arxiv.org/abs/2602.15822. Accessed 2026-12-28.
+3. First Proof solutions and comments, Cowles Foundation Discussion Paper 2511, 2026-02-14. https://cowles.yale.edu/sites/default/files/2026-04/d2511.pdf. Accessed 2026-12-28.
+4. Dietmar Wolz and Ingo Althofer, Proof of the Finite Free Stam Inequality, 2026-02-10. https://althofer.de/q4_proof11.pdf. Accessed 2026-12-28.
+
+**Skeptical correction:** A high-precision numerical search at n=4 is not a proof, and the absence of a result in one preprint is not a global proof of openness. The generalized p<2 case remains likely-open-provisional; novelty-unresolved pending broader literature review. The p=2 case is established prior work, not a candidate discovery.
+
+No numerical experiment, interval arithmetic, Lean formalization, compilation, or new proof was performed by this laboratory on 2026-12-28. Next action: inspect Hashemi's exact Conjecture 5.2 and Schubr's source package, then formulate the n=4, 1<p<2 target without exponent or hypothesis ambiguity.
