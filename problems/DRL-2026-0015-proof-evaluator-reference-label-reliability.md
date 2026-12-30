@@ -94,3 +94,36 @@ This dossier proposes an empirical methodology, not a new theorem and not a clai
 3. Cai et al. (2026), *Cogentic: Multi-Agent Orchestration for Automated Proof Discovery*, arXiv:2609.40324. https://arxiv.org/abs/2609.40324
 4. Google Research (2026-12-18), *Mathematical proof discovery with Gemini*. https://research.google/blog/mathematical-proof-discovery-with-gemini/
 5. Firsching et al. (2026), *Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics*, arXiv:2605.13171. https://arxiv.org/abs/2605.13171
+
+
+## Timestamped addendum — 2026-12-30 07:59 IST
+
+### New prior-art check
+
+Exact public-web queries run on 2026-12-30:
+- `AI mathematical proof verifier benchmark expert annotated proof trajectories inter-rater agreement 2026`
+- `AdvancedMathBench VerifierBench 888 proof trajectories expert annotations`
+- `ProofBench verifier natural language proof checking Lean checker limitation`
+- `Autoform-Hard benchmark proof verification tasks 2026`
+
+Sources consulted:
+1. InternLM, **AdvancedMathBench** repository, https://github.com/InternLM/AdvancedMathBench (search result inspected 2026-12-30). Its overview reports ProverBench with 245 expert-reviewed problems and VerifierBench with 888 proof trajectories carrying full-chain expert annotations, including fatal/recoverable errors and explanations; it also describes meta-verification against expert annotations.
+2. Vals AI, **ProofBench Leaderboard and Methodology**, https://www.vals.ai/benchmarks/proof_bench (updated 2026-12-03; inspected 2026-12-30). The page says ProofBench is archived and measures formally verified proof generation, not evaluation of an existing natural-language proof.
+3. Vals AI, **Best AI for Math: Autoform-Hard and ProofBench Rankings**, https://www.vals.ai/content/best-ai-for-math (updated 2026-12-20 according to page; inspected 2026-12-30). It distinguishes task formats and explicitly notes that ProofBench/Autoform-Hard grade Lean output and do not test whether a model can check an existing proof, find mistakes, or provide feedback.
+4. Baksys et al., **miniF2F-Dafny: LLM-Guided Mathematical Theorem Proving via Auto-Active Verification**, ICML 2026, https://proceedings.mlr.press/v306/baksys26a.html (page inspected 2026-12-30). This is adjacent proof-generation/auto-active-verification work, not evidence that the exact expert-label uncertainty question is solved.
+
+### Revised assessment
+
+The broad premise that expert-annotated proof-verification datasets are missing is false: AdvancedMathBench VerifierBench is direct prior art and substantially overlaps the proposed direction. The prior dossier should therefore not imply that multi-rater/expert-annotated proof-error evaluation is itself novel.
+
+A narrower question remains unresolved: quantify *between-expert disagreement and reference-label uncertainty* (rather than only agreement of a model with expert annotations), and measure how model rankings / false-accept estimates change under alternative defensible adjudication rules. The repository overview does not provide enough methodological detail to determine whether VerifierBench already performs this analysis. Novelty remains **not established**.
+
+Skeptical review:
+- Expert annotations do not automatically imply multiple independent raters per artifact.
+- "Full-chain annotations" and meta-verification do not, by themselves, establish inter-rater reliability or adjudication robustness.
+- Conversely, absence of those details from a repository overview is not evidence they are absent from the full paper or dataset documentation.
+- The study must first inspect the actual annotation schema, annotator counts, adjudication protocol, and per-item label provenance before claiming a gap.
+
+No dataset was downloaded, no labels were analyzed, no experiment was run, and no benchmark claim was independently replicated. No Lean work is applicable to this empirical methodology question.
+
+**Decision:** retain DRL-2026-0015 as a candidate but downgrade novelty confidence to **low / unresolved**. Next action: inspect AdvancedMathBench VerifierBench paper, data schema, and annotation protocol; abandon or reformulate the candidate if independent-rater provenance and disagreement analysis are already present.
