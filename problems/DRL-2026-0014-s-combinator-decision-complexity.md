@@ -82,3 +82,10 @@ Sources rechecked:
 - https://github.com/Lampese/s-word-problem
 - https://www.cs.tau.ac.il/~nachum/rtaloop/problems/complete.pdf (RTA open-problem list; search result surfaced Problem 97)
 Accessed 2026-12-27.
+
+
+## Timestamped addendum — 2026-12-31 07:57 IST
+
+Re-opened the complete arXiv paper on 2026-12-31: https://arxiv.org/abs/2612.37850. The paper's current record identifies Yixuan Sun's Theorem 1.1: the algorithm terminates on every pair and returns yes exactly for convertible terms. Section 1.1 specifies the increasing-depth Test_n loop; Section 1.2 explains that recursive coefficient calls can increase ordinary term size, and uses a transfinite filtration up to omega+omega in the correctness argument. The paper explicitly distinguishes Waldmann's earlier normalization procedure (which resolves pairs where at least one input has a normal form) from the remaining non-normalizing cases addressed here.
+
+Exact query rechecked: `S-combinator word problem complexity decision algorithm complexity`; source: Sun, arXiv:2612.37850, full HTML paper, accessed 2026-12-31. This direct inspection strengthens the statement of the established decidability result but does not establish a time/space bound or prove that the complexity question is open. No recurrence, reduction, profiling, Lean build, or new complexity result was produced. Status remains `novelty-unresolved`.
