@@ -88,3 +88,25 @@ This creates a practical trust gap for large-scale paper-to-Lean corpora: a succ
 - Benzmüller (2026), arXiv:2612.42654: https://arxiv.org/abs/2612.42654
 - Benzmüller (2026), benchmark data: https://doi.org/10.5281/zenodo.24530339
 - Sun (2026), arXiv:2612.37850: https://arxiv.org/abs/2612.37850
+
+
+## Timestamped addendum — 2027-01-01 07:59 IST
+
+A fresh literature search materially changed the prior-art assessment.
+
+Exact queries:
+- `Lean 4 autoformalization semantic fidelity benchmark formalization statement correctness paper theorem alignment 2026`
+- `"semantic fidelity" Lean formalization benchmark statement alignment project-level evaluation 2026`
+- `"formalization fidelity" autoformalization theorem statement semantic alignment proof assistant benchmark`
+
+New sources consulted:
+1. Manik & Ge, *Auditing AI-Assisted Mathematical Formalization with Lean 4: A Case Study of Autonomy, Assisted Recovery, and Semantic Fidelity*, arXiv:2612.27579 (2026-10-06), https://arxiv.org/abs/2612.27579. Reports an artifact-centered case study, separate autonomy/fidelity assessments, 25 items, and reviewer-sensitivity analysis.
+2. Shen et al., *MechAlign: Evaluating Semantic Alignment at the Project Level in Mathematical Formalization*, arXiv:2610.35269 (2026-10-26), https://arxiv.org/abs/2610.35269. Introduces dependency-aware project-level alignment review using LeanTrace; reports review of 201 results from 173 projects and a 501-instance LeanReviewBench.
+3. Qiu et al., *LeanReviewBench: Semantic Alignment Review in Mathematical Lean Projects*, arXiv:2611.30361 (2026-11-23), https://arxiv.org/abs/2611.30361. Reports 197 versioned inputs from 18 projects, with human-reviewed aligned/misaligned labels and historical pairs.
+4. Kim, Han & Hwang, *Benchmarking Testing in Automated Theorem Proving*, ACL 2026, https://aclanthology.org/2026.acl-industry.150/. Uses successor-theorem compilation as a semantic test; reports 2,206 problems across five Lean repositories.
+5. Zhang et al., *Beyond Compilation: Evaluating Faithful Natural-Language-to-Lean Statement Formalization*, arXiv:2606.31002 (2026-06-30), https://arxiv.org/abs/2606.31002. Reports a 400-entry benchmark and a substantial compilation-versus-faithfulness gap.
+6. Poiroux et al., *Reliable Evaluation and Benchmarks for Statement Autoformalization*, EMNLP 2025, https://aclanthology.org/2025.emnlp-main.907/. Introduces BEq+, ProofNet# and RLM25.
+
+Assessment: the broad question in this dossier is clearly established prior art, not a novel contribution. The previous candidate should be downgraded from `candidate; novelty-unresolved` to `prior-art-found; broad novelty not supported`. A narrower extension (for example, longitudinal source-version drift or evaluator calibration under project evolution) remains only a possible question; no novelty claim is made until the existing methods and datasets are compared in depth.
+
+No benchmark was downloaded, no code or Lean was run, no independent replication was performed, and no new empirical result was produced. Next action: compare methods, annotation schemas, version histories and failure taxonomies across the above works; retire the broad candidate if no defensible gap remains.
